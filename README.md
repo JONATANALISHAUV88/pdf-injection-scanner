@@ -53,3 +53,12 @@ Severity: high
   [white_text] count=155
   [hidden_text_discrepancy] hidden_len=157
 `` ` ``
+
+## Sample output
+
+    $ python scanner.py samples
+
+    File: samples\test_white.pdf
+    Severity: high
+      [white_text] count=155
+      [hidden_text_discrepancy] hidden_len=157
