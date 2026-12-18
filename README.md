@@ -43,3 +43,13 @@ prompt injection לתוך סוכני AI או צנרות RAG.
 ## סטטוס
 
 כלי מינימלי. לא מייצר דוחות, לא מתחבר ל-RAG בעצמו.
+
+## Sample output
+
+`` ` ``n$ python scanner.py samples
+
+File: samples\test_white.pdf
+Severity: high
+  [white_text] count=155
+  [hidden_text_discrepancy] hidden_len=157
+`` ` ``
